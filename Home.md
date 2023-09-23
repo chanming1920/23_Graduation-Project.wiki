@@ -2,24 +2,25 @@ Welcome to the 23_Graduation-Project
 
 한세대 201910053 컴퓨터공학  
 # 졸업프로젝트 II
-> 프로젝트명: MATLAB을 이용한 로보틱스 구현
+> 프로젝트명: 딥러닝을 통한 이미지 디노이징
 
 1. 주제선정배경
 
--로봇연구 비젼 실현
+-ai의 발전으로 이미지에 대한 기술 확대중
 
--현재 수강중인 MATLAB의 심화활용
+-딥러닝을 통한 디지털 데이터를 다루기
 
 2. 개발환경
-- MATLAB_Robotics
+- MATLAB
+- HTML, CSS, JavaScript
+- python
 
 3. **구현기술**
+-웹사이트 개발과 이미지 디노이징 기능 추가하기
 
-![이미지_230913_232111](https://github.com/chanming1920/23_Graduation-Project/assets/63197820/3f2b09e7-c6f5-4772-ac91-1767f38410db)
 
-로봇팔 시뮬레이션
-***
+
 4. 구현결과
-
+-
 5. 기대효과
 
